@@ -1,0 +1,3 @@
+schema里面zomble objects不选择；malloc stack里面选择Live Allocations Only
+
+project的Build Setting中Debug Information Format选择DWARF with dSYM File
